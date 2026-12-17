@@ -22,7 +22,7 @@ repository               : "DrPekar/drpekar.github.io"
 author:
   # Biographic information
   avatar           : "profile.jpg"
-  name             : "Martin Pekár Christensen"
+  name             : "Dr. Martin Pekár Christensen"
   pronouns         : # example: "she/her"  
   bio              : "I am a PhD from Aalborg University researching semantic data lakes, where I aim to enable example-driven data discovery using semantic-aware table search by utilizing knowledge graphs and adaptive and progressive indexing for data discovery. Scalability is a substantial part of this research."
   location         : "Copenhagen, Denmark"
